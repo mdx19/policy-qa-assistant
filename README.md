@@ -31,4 +31,4 @@ Fixed patterns. Product and date detection miss unusual wording, and a question 
 Evaluation. Tuned on 11 questions only. I would build a larger test set first.
 Time spent
 
-About __ hours.
+About 3.5 hours.
