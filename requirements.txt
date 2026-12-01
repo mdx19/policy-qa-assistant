@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# The project uses only the Python 3.12 standard library; the model runs in Ollama.

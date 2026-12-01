@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Company material: not to be redistributed
+corpus/
+questions_practice.jsonl
+
+# Generated files
+.cache/
+answers*.jsonl
+trace*.jsonl
+
+# Editor
+.vscode/
